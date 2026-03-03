@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Database
+backend/erp.db
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store

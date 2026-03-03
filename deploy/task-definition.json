@@ -1,0 +1,18 @@
+{
+  "family": "smartlens-erp",
+  "containerDefinitions": [
+    {
+      "name": "smartlens-app",
+      "image": "your-dockerhub-username/smartlens-erp:latest",
+      "cpu": 256,
+      "memory": 512,
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 5000,
+          "hostPort": 5000
+        }
+      ]
+    }
+  ]
+}
